@@ -62,3 +62,22 @@ Create `EXPLANATION.md` (max 250 words) containing:
 ## Submission
 
 - Submit a public GitHub repository URL containing your solution to the Google form link provided.
+
+## Run Tests Locally
+
+1. Create and activate a virtual environment.
+2. Install dependencies:
+   `pip install -r requirements.txt`
+3. Run tests:
+   `pytest -v`
+
+## Run Tests With Docker
+
+1. Build image:
+```bash
+docker build -t ai-experts-assignment-3 .
+```
+2. Run tests in container:
+```bash
+docker run --rm ai-experts-assignment-3
+```
